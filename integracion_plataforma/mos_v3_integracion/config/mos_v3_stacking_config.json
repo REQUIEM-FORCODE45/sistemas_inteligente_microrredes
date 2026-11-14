@@ -1,0 +1,126 @@
+{
+  "weights": {
+    "shortwave_radiation": {
+      "tx_heavy": 0.2,
+      "sf_heavy": 0.1,
+      "tx_local": 0.05,
+      "lgbm_v2": 0.65
+    },
+    "direct_normal_irradiance": {
+      "tx_heavy": 0.6,
+      "sf_heavy": 0.15,
+      "tx_local": 0.0,
+      "lgbm_v2": 0.25
+    },
+    "diffuse_radiation": {
+      "tx_heavy": 0.4,
+      "sf_heavy": 0.0,
+      "tx_local": 0.4,
+      "lgbm_v2": 0.2
+    },
+    "temperature_2m": {
+      "tx_heavy": 0.45,
+      "sf_heavy": 0.05,
+      "tx_local": 0.05,
+      "lgbm_v2": 0.45
+    },
+    "relative_humidity_2m": {
+      "tx_heavy": 0.35,
+      "sf_heavy": 0.0,
+      "tx_local": 0.15,
+      "lgbm_v2": 0.5
+    },
+    "cloud_cover": {
+      "tx_heavy": 0.5,
+      "sf_heavy": 0.0,
+      "tx_local": 0.5,
+      "lgbm_v2": 0.0
+    },
+    "wind_speed_100m": {
+      "tx_heavy": 0.35,
+      "sf_heavy": 0.15,
+      "tx_local": 0.3,
+      "lgbm_v2": 0.2
+    },
+    "wind_speed_10m": {
+      "tx_heavy": 0.35,
+      "sf_heavy": 0.05,
+      "tx_local": 0.15,
+      "lgbm_v2": 0.45
+    },
+    "surface_pressure": {
+      "tx_heavy": 0.25,
+      "sf_heavy": 0.1,
+      "tx_local": 0.1,
+      "lgbm_v2": 0.55
+    },
+    "precipitation": {
+      "tx_heavy": 0.3,
+      "sf_heavy": 0.05,
+      "tx_local": 0.05,
+      "lgbm_v2": 0.6
+    }
+  },
+  "weights_neural_only": {
+    "shortwave_radiation": {
+      "tx_heavy": 0.5,
+      "sf_heavy": 0.5,
+      "tx_local": 0.0,
+      "lgbm_v2": 0.0
+    },
+    "direct_normal_irradiance": {
+      "tx_heavy": 0.75,
+      "sf_heavy": 0.25,
+      "tx_local": 0.0,
+      "lgbm_v2": 0.0
+    },
+    "diffuse_radiation": {
+      "tx_heavy": 0.45,
+      "sf_heavy": 0.0,
+      "tx_local": 0.55,
+      "lgbm_v2": 0.0
+    },
+    "temperature_2m": {
+      "tx_heavy": 0.55,
+      "sf_heavy": 0.15,
+      "tx_local": 0.3,
+      "lgbm_v2": 0.0
+    },
+    "relative_humidity_2m": {
+      "tx_heavy": 0.5,
+      "sf_heavy": 0.05,
+      "tx_local": 0.45,
+      "lgbm_v2": 0.0
+    },
+    "cloud_cover": {
+      "tx_heavy": 0.5,
+      "sf_heavy": 0.0,
+      "tx_local": 0.5,
+      "lgbm_v2": 0.0
+    },
+    "wind_speed_100m": {
+      "tx_heavy": 0.4,
+      "sf_heavy": 0.25,
+      "tx_local": 0.35,
+      "lgbm_v2": 0.0
+    },
+    "wind_speed_10m": {
+      "tx_heavy": 0.4,
+      "sf_heavy": 0.2,
+      "tx_local": 0.4,
+      "lgbm_v2": 0.0
+    },
+    "surface_pressure": {
+      "tx_heavy": 0.4,
+      "sf_heavy": 0.2,
+      "tx_local": 0.4,
+      "lgbm_v2": 0.0
+    },
+    "precipitation": {
+      "tx_heavy": 0.5,
+      "sf_heavy": 0.0,
+      "tx_local": 0.5,
+      "lgbm_v2": 0.0
+    }
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "Persistencia_24h": {
+    "shortwave_radiation": {
+      "MAE": 61.165,
+      "RMSE": 122.518,
+      "Ramp_MAE": 56.217,
+      "Corr": 0.912,
+      "Std_Ratio": 1.028,
+      "Cov80_pct": 48.4,
+      "MPIW": 0.0
+    },
+    "direct_normal_irradiance": {
+      "MAE": 115.402,
+      "RMSE": 206.665,
+      "Ramp_MAE": 102.227,
+      "Corr": 0.704,
+      "Std_Ratio": 1.03,
+      "Cov80_pct": 49.6,
+      "MPIW": 0.0
+    },
+    "diffuse_radiation": {
+      "MAE": 27.202,
+      "RMSE": 52.887,
+      "Ramp_MAE": 28.366,
+      "Corr": 0.884,
+      "Std_Ratio": 0.978,
+      "Cov80_pct": 48.4,
+      "MPIW": 0.0
+    },
+    "temperature_2m": {
+      "MAE": 1.081,
+      "RMSE": 1.458,
+      "Ramp_MAE": 0.699,
+      "Corr": 0.873,
+      "Std_Ratio": 1.003,
+      "Cov80_pct": 4.0,
+      "MPIW": 0.0
+    },
+    "relative_humidity_2m": {
+      "MAE": 7.66,
+      "RMSE": 10.908,
+      "Ramp_MAE": 4.591,
+      "Corr": 0.753,
+      "Std_Ratio": 0.996,
+      "Cov80_pct": 7.2,
+      "MPIW": 0.0
+    },
+    "cloud_cover": {
+      "MAE": 19.548,
+      "RMSE": 31.651,
+      "Ramp_MAE": 15.93,
+      "Corr": 0.142,
+      "Std_Ratio": 0.971,
+      "Cov80_pct": 26.5,
+      "MPIW": 0.0
+    },
+    "wind_speed_100m": {
+      "MAE": 0.766,
+      "RMSE": 1.007,
+      "Ramp_MAE": 0.699,
+      "Corr": 0.358,
+      "Std_Ratio": 0.996,
+      "Cov80_pct": 0.4,
+      "MPIW": 0.0
+    },
+    "wind_speed_10m": {
+      "MAE": 0.505,
+      "RMSE": 0.672,
+      "Ramp_MAE": 0.455,
+      "Corr": 0.465,
+      "Std_Ratio": 1.01,
+      "Cov80_pct": 0.8,
+      "MPIW": 0.0
+    },
+    "surface_pressure": {
+      "MAE": 0.938,
+      "RMSE": 1.237,
+      "Ramp_MAE": 0.467,
+      "Corr": 0.832,
+      "Std_Ratio": 0.983,
+      "Cov80_pct": 4.0,
+      "MPIW": 0.0
+    },
+    "precipitation": {
+      "MAE": 0.507,
+      "RMSE": 1.324,
+      "Ramp_MAE": 0.663,
+      "Corr": 0.31,
+      "Std_Ratio": 0.9,
+      "Cov80_pct": 0.6,
+      "MPIW": 0.0
+    }
+  },
+  "iTransformer_v1": {
+    "shortwave_radiation": {
+      "MAE": 51.177,
+      "RMSE": 100.15,
+      "Ramp_MAE": 42.038,
+      "Corr": 0.939,
+      "Std_Ratio": 0.994,
+      "Cov80_pct": 89.0,
+      "MPIW": 196.86
+    },
+    "direct_normal_irradiance": {
+      "MAE": 95.085,
+      "RMSE": 165.27,
+      "Ramp_MAE": 75.712,
+      "Corr": 0.785,
+      "Std_Ratio": 0.867,
+      "Cov80_pct": 82.0,
+      "MPIW": 249.98
+    },
+    "diffuse_radiation": {
+      "MAE": 22.029,
+      "RMSE": 41.197,
+      "Ramp_MAE": 21.099,
+      "Corr": 0.929,
+      "Std_Ratio": 0.973,
+      "Cov80_pct": 88.0,
+      "MPIW": 76.58
+    },
+    "temperature_2m": {
+      "MAE": 0.889,
+      "RMSE": 1.165,
+      "Ramp_MAE": 0.513,
+      "Corr": 0.915,
+      "Std_Ratio": 0.919,
+      "Cov80_pct": 79.5,
+      "MPIW": 2.89
+    },
+    "relative_humidity_2m": {
+      "MAE": 6.523,
+      "RMSE": 8.933,
+      "Ramp_MAE": 3.356,
+      "Corr": 0.82,
+      "Std_Ratio": 0.811,
+      "Cov80_pct": 80.0,
+      "MPIW": 20.6
+    },
+    "cloud_cover": {
+      "MAE": 14.593,
+      "RMSE": 24.855,
+      "Ramp_MAE": 9.791,
+      "Corr": 0.274,
+      "Std_Ratio": 0.299,
+      "Cov80_pct": 85.8,
+      "MPIW": 47.54
+    },
+    "wind_speed_100m": {
+      "MAE": 0.585,
+      "RMSE": 0.77,
+      "Ramp_MAE": 0.505,
+      "Corr": 0.521,
+      "Std_Ratio": 0.566,
+      "Cov80_pct": 78.2,
+      "MPIW": 1.83
+    },
+    "wind_speed_10m": {
+      "MAE": 0.388,
+      "RMSE": 0.509,
+      "Ramp_MAE": 0.334,
+      "Corr": 0.623,
+      "Std_Ratio": 0.645,
+      "Cov80_pct": 80.0,
+      "MPIW": 1.22
+    },
+    "surface_pressure": {
+      "MAE": 0.781,
+      "RMSE": 1.017,
+      "Ramp_MAE": 0.343,
+      "Corr": 0.883,
+      "Std_Ratio": 0.914,
+      "Cov80_pct": 77.7,
+      "MPIW": 2.39
+    },
+    "precipitation": {
+      "MAE": 0.378,
+      "RMSE": 1.077,
+      "Ramp_MAE": 0.46,
+      "Corr": 0.483,
+      "Std_Ratio": 0.315,
+      "Cov80_pct": 86.8,
+      "MPIW": 0.9
+    }
+  },
+  "ECMWF_Crudo": {
+    "shortwave_radiation": {
+      "MAE": 30.931,
+      "RMSE": 62.256,
+      "Ramp_MAE": 35.09,
+      "Corr": 0.976,
+      "Std_Ratio": 0.966,
+      "Cov80_pct": 48.7,
+      "MPIW": 0.0
+    },
+    "direct_normal_irradiance": {
+      "MAE": 64.086,
+      "RMSE": 115.123,
+      "Ramp_MAE": 61.644,
+      "Corr": 0.922,
+      "Std_Ratio": 0.784,
+      "Cov80_pct": 49.4,
+      "MPIW": 0.0
+    },
+    "diffuse_radiation": {
+      "MAE": 27.26,
+      "RMSE": 50.937,
+      "Ramp_MAE": 20.119,
+      "Corr": 0.95,
+      "Std_Ratio": 1.214,
+      "Cov80_pct": 48.2,
+      "MPIW": 0.0
+    },
+    "temperature_2m": {
+      "MAE": 1.074,
+      "RMSE": 1.348,
+      "Ramp_MAE": 0.58,
+      "Corr": 0.901,
+      "Std_Ratio": 0.848,
+      "Cov80_pct": 2.5,
+      "MPIW": 0.0
+    },
+    "relative_humidity_2m": {
+      "MAE": 7.38,
+      "RMSE": 9.484,
+      "Ramp_MAE": 3.6,
+      "Corr": 0.8,
+      "Std_Ratio": 0.85,
+      "Cov80_pct": 7.0,
+      "MPIW": 0.0
+    },
+    "cloud_cover": {
+      "MAE": 29.103,
+      "RMSE": 38.798,
+      "Ramp_MAE": 11.45,
+      "Corr": 0.435,
+      "Std_Ratio": 1.295,
+      "Cov80_pct": 15.6,
+      "MPIW": 0.0
+    },
+    "wind_speed_100m": {
+      "MAE": 2.776,
+      "RMSE": 3.45,
+      "Ramp_MAE": 0.626,
+      "Corr": 0.39,
+      "Std_Ratio": 2.745,
+      "Cov80_pct": 0.2,
+      "MPIW": 0.0
+    },
+    "wind_speed_10m": {
+      "MAE": 1.618,
+      "RMSE": 2.052,
+      "Ramp_MAE": 0.425,
+      "Corr": 0.341,
+      "Std_Ratio": 2.296,
+      "Cov80_pct": 0.3,
+      "MPIW": 0.0
+    },
+    "surface_pressure": {
+      "MAE": 1.722,
+      "RMSE": 1.85,
+      "Ramp_MAE": 0.399,
+      "Corr": 0.95,
+      "Std_Ratio": 0.888,
+      "Cov80_pct": 0.1,
+      "MPIW": 0.0
+    },
+    "precipitation": {
+      "MAE": 0.355,
+      "RMSE": 1.057,
+      "Ramp_MAE": 0.454,
+      "Corr": 0.502,
+      "Std_Ratio": 0.361,
+      "Cov80_pct": 51.3,
+      "MPIW": 0.0
+    }
+  },
+  "LightGBM_MOS_v2": {
+    "shortwave_radiation": {
+      "MAE": 29.296,
+      "RMSE": 59.529,
+      "Ramp_MAE": 37.603,
+      "Corr": 0.978,
+      "Std_Ratio": 0.974,
+      "Cov80_pct": 33.0,
+      "MPIW": 0.0
+    },
+    "direct_normal_irradiance": {
+      "MAE": 60.121,
+      "RMSE": 108.101,
+      "Ramp_MAE": 70.569,
+      "Corr": 0.913,
+      "Std_Ratio": 0.934,
+      "Cov80_pct": 29.2,
+      "MPIW": 0.0
+    },
+    "diffuse_radiation": {
+      "MAE": 19.379,
+      "RMSE": 37.873,
+      "Ramp_MAE": 21.793,
+      "Corr": 0.94,
+      "Std_Ratio": 0.942,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "temperature_2m": {
+      "MAE": 0.601,
+      "RMSE": 0.793,
+      "Ramp_MAE": 0.541,
+      "Corr": 0.963,
+      "Std_Ratio": 0.916,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "relative_humidity_2m": {
+      "MAE": 4.515,
+      "RMSE": 6.124,
+      "Ramp_MAE": 3.599,
+      "Corr": 0.922,
+      "Std_Ratio": 0.859,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "cloud_cover": {
+      "MAE": 15.128,
+      "RMSE": 22.495,
+      "Ramp_MAE": 12.3,
+      "Corr": 0.438,
+      "Std_Ratio": 0.622,
+      "Cov80_pct": 4.9,
+      "MPIW": 0.0
+    },
+    "wind_speed_100m": {
+      "MAE": 0.618,
+      "RMSE": 0.796,
+      "Ramp_MAE": 0.577,
+      "Corr": 0.476,
+      "Std_Ratio": 0.633,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "wind_speed_10m": {
+      "MAE": 0.369,
+      "RMSE": 0.481,
+      "Ramp_MAE": 0.356,
+      "Corr": 0.672,
+      "Std_Ratio": 0.645,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "surface_pressure": {
+      "MAE": 0.412,
+      "RMSE": 0.545,
+      "Ramp_MAE": 0.363,
+      "Corr": 0.969,
+      "Std_Ratio": 0.914,
+      "Cov80_pct": 0.0,
+      "MPIW": 0.0
+    },
+    "precipitation": {
+      "MAE": 0.355,
+      "RMSE": 1.057,
+      "Ramp_MAE": 0.454,
+      "Corr": 0.502,
+      "Std_Ratio": 0.361,
+      "Cov80_pct": 51.3,
+      "MPIW": 0.0
+    }
+  },
+  "MOS_v3_Neural_CQR": {
+    "shortwave_radiation": {
+      "MAE": 28.958,
+      "RMSE": 57.459,
+      "Ramp_MAE": 37.302,
+      "Corr": 0.98,
+      "Std_Ratio": 0.994,
+      "Cov80_pct": 84.5,
+      "MPIW": 84.07
+    },
+    "direct_normal_irradiance": {
+      "MAE": 56.398,
+      "RMSE": 103.797,
+      "Ramp_MAE": 68.8,
+      "Corr": 0.92,
+      "Std_Ratio": 0.923,
+      "Cov80_pct": 83.4,
+      "MPIW": 138.88
+    },
+    "diffuse_radiation": {
+      "MAE": 19.113,
+      "RMSE": 36.99,
+      "Ramp_MAE": 20.618,
+      "Corr": 0.951,
+      "Std_Ratio": 1.067,
+      "Cov80_pct": 84.2,
+      "MPIW": 52.3
+    },
+    "temperature_2m": {
+      "MAE": 0.563,
+      "RMSE": 0.732,
+      "Ramp_MAE": 0.487,
+      "Corr": 0.969,
+      "Std_Ratio": 0.921,
+      "Cov80_pct": 79.6,
+      "MPIW": 1.81
+    },
+    "relative_humidity_2m": {
+      "MAE": 4.301,
+      "RMSE": 5.704,
+      "Ramp_MAE": 3.214,
+      "Corr": 0.932,
+      "Std_Ratio": 0.879,
+      "Cov80_pct": 78.1,
+      "MPIW": 13.23
+    },
+    "cloud_cover": {
+      "MAE": 13.075,
+      "RMSE": 21.031,
+      "Ramp_MAE": 9.946,
+      "Corr": 0.531,
+      "Std_Ratio": 0.651,
+      "Cov80_pct": 81.4,
+      "MPIW": 40.2
+    },
+    "wind_speed_100m": {
+      "MAE": 0.528,
+      "RMSE": 0.691,
+      "Ramp_MAE": 0.511,
+      "Corr": 0.647,
+      "Std_Ratio": 0.75,
+      "Cov80_pct": 73.2,
+      "MPIW": 1.41
+    },
+    "wind_speed_10m": {
+      "MAE": 0.358,
+      "RMSE": 0.468,
+      "Ramp_MAE": 0.338,
+      "Corr": 0.697,
+      "Std_Ratio": 0.788,
+      "Cov80_pct": 74.2,
+      "MPIW": 0.98
+    },
+    "surface_pressure": {
+      "MAE": 0.388,
+      "RMSE": 0.517,
+      "Ramp_MAE": 0.327,
+      "Corr": 0.972,
+      "Std_Ratio": 0.927,
+      "Cov80_pct": 81.5,
+      "MPIW": 1.31
+    },
+    "precipitation": {
+      "MAE": 0.355,
+      "RMSE": 0.963,
+      "Ramp_MAE": 0.455,
+      "Corr": 0.586,
+      "Std_Ratio": 0.639,
+      "Cov80_pct": 82.1,
+      "MPIW": 0.74
+    }
+  },
+  "MOS_v3_Hybrid_CQR": {
+    "shortwave_radiation": {
+      "MAE": 28.227,
+      "RMSE": 57.241,
+      "Ramp_MAE": 36.167,
+      "Corr": 0.98,
+      "Std_Ratio": 0.981,
+      "Cov80_pct": 82.9,
+      "MPIW": 85.38
+    },
+    "direct_normal_irradiance": {
+      "MAE": 54.13,
+      "RMSE": 98.742,
+      "Ramp_MAE": 66.041,
+      "Corr": 0.928,
+      "Std_Ratio": 0.916,
+      "Cov80_pct": 81.6,
+      "MPIW": 138.55
+    },
+    "diffuse_radiation": {
+      "MAE": 18.11,
+      "RMSE": 34.721,
+      "Ramp_MAE": 19.913,
+      "Corr": 0.954,
+      "Std_Ratio": 1.038,
+      "Cov80_pct": 84.7,
+      "MPIW": 51.82
+    },
+    "temperature_2m": {
+      "MAE": 0.557,
+      "RMSE": 0.732,
+      "Ramp_MAE": 0.493,
+      "Corr": 0.969,
+      "Std_Ratio": 0.918,
+      "Cov80_pct": 79.0,
+      "MPIW": 1.79
+    },
+    "relative_humidity_2m": {
+      "MAE": 4.236,
+      "RMSE": 5.696,
+      "Ramp_MAE": 3.265,
+      "Corr": 0.933,
+      "Std_Ratio": 0.864,
+      "Cov80_pct": 77.1,
+      "MPIW": 13.01
+    },
+    "cloud_cover": {
+      "MAE": 13.075,
+      "RMSE": 21.031,
+      "Ramp_MAE": 9.946,
+      "Corr": 0.531,
+      "Std_Ratio": 0.651,
+      "Cov80_pct": 81.4,
+      "MPIW": 40.2
+    },
+    "wind_speed_100m": {
+      "MAE": 0.517,
+      "RMSE": 0.674,
+      "Ramp_MAE": 0.511,
+      "Corr": 0.66,
+      "Std_Ratio": 0.686,
+      "Cov80_pct": 73.4,
+      "MPIW": 1.44
+    },
+    "wind_speed_10m": {
+      "MAE": 0.347,
+      "RMSE": 0.453,
+      "Ramp_MAE": 0.337,
+      "Corr": 0.715,
+      "Std_Ratio": 0.705,
+      "Cov80_pct": 74.0,
+      "MPIW": 0.98
+    },
+    "surface_pressure": {
+      "MAE": 0.386,
+      "RMSE": 0.513,
+      "Ramp_MAE": 0.332,
+      "Corr": 0.973,
+      "Std_Ratio": 0.917,
+      "Cov80_pct": 80.2,
+      "MPIW": 1.27
+    },
+    "precipitation": {
+      "MAE": 0.341,
+      "RMSE": 0.986,
+      "Ramp_MAE": 0.45,
+      "Corr": 0.586,
+      "Std_Ratio": 0.438,
+      "Cov80_pct": 82.7,
+      "MPIW": 0.7
+    }
+  },
+  "PV_100kWp_Impact": {
+    "iTransformer_v1": {
+      "MAE_kW": 3.042,
+      "RMSE_kW": 5.948,
+      "Ramp_MAE_kW": 2.457,
+      "Corr": 0.964,
+      "Cov80_pct": 91.6,
+      "MPIW_kW": 18.0
+    },
+    "ECMWF_Crudo": {
+      "MAE_kW": 2.236,
+      "RMSE_kW": 4.305,
+      "Ramp_MAE_kW": 2.062,
+      "Corr": 0.9833,
+      "Cov80_pct": 45.8,
+      "MPIW_kW": 0.0
+    },
+    "LightGBM_MOS_v2": {
+      "MAE_kW": 2.501,
+      "RMSE_kW": 4.935,
+      "Ramp_MAE_kW": 2.738,
+      "Corr": 0.9766,
+      "Cov80_pct": 0.0,
+      "MPIW_kW": 0.0
+    },
+    "MOS_v3_Neural_CQR": {
+      "MAE_kW": 1.812,
+      "RMSE_kW": 3.642,
+      "Ramp_MAE_kW": 2.14,
+      "Corr": 0.9861,
+      "Cov80_pct": 90.8,
+      "MPIW_kW": 10.37
+    },
+    "MOS_v3_Hybrid_CQR": {
+      "MAE_kW": 1.841,
+      "RMSE_kW": 3.679,
+      "Ramp_MAE_kW": 2.137,
+      "Corr": 0.9857,
+      "Cov80_pct": 87.7,
+      "MPIW_kW": 10.36
+    }
+  }
+}

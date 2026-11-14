@@ -1,0 +1,94 @@
+{
+  "checkpoints/SOFTS_MOS_NWP_best.pt": {
+    "sha256": "4abe9112e21c648793d3c6c0e52b1a71546a73f48eb35b6284489175a4954098",
+    "size_bytes": 4536324
+  },
+  "checkpoints/TimeXer_Heavy_MOS_best.pt": {
+    "sha256": "855a855d488cbd059fdd1382c5c8e27a14224da56319c4c8d4d7215bbf43ec54",
+    "size_bytes": 13692233
+  },
+  "checkpoints/TimeXer_MOS_NWP_best.pt": {
+    "sha256": "d2a7703484b1ad2afa12d6a9f8ef987f61a4bdea5bcd85a880abb872259c3fdb",
+    "size_bytes": 3045036
+  },
+  "config/config_modelos.json": {
+    "sha256": "9aa1b0bae26477b523b508d9bd5dc85adb95e7a01669f8dee646dabe215b382c",
+    "size_bytes": 9589
+  },
+  "config/cqr_deltas_72h.npz": {
+    "sha256": "06d332a15d3f197440f866633b18d12d4949d8e59a30aacd4aa5f2526af5c6e2",
+    "size_bytes": 5548
+  },
+  "config/cqr_deltas_72h_lean_fast.npz": {
+    "sha256": "789671974e30bcb1f1e77d41e5816b4d23a712af4f1853b11efc96dd13a8e100",
+    "size_bytes": 5548
+  },
+  "config/cqr_deltas_72h_lean_optimal.npz": {
+    "sha256": "fd73f193a477fc23242ae0878c0aeef6e5dc31b6d21bc2ee25d001778abd0d16",
+    "size_bytes": 5548
+  },
+  "config/ensemble_cqr_config.json": {
+    "sha256": "2d9ab1900624bbde791fcfda8ee57915c0f34fc0dc94b43a33079213bee74afb",
+    "size_bytes": 814
+  },
+  "config/mos_v3_lean_stacking_config.json": {
+    "sha256": "ad438651e695637130e14f5b0304ba3ac2470d6ba7d40971d46f56d589018aa7",
+    "size_bytes": 1873
+  },
+  "config/mos_v3_stacking_config.json": {
+    "sha256": "e51f2a1d3ea04fcc4601a4ec843ef463834b2b7501788ab95ae43b6700d49af3",
+    "size_bytes": 2673
+  },
+  "metrics/benchmark_velocidad_mos_v3.json": {
+    "sha256": "a09be3ed7f85420c3a59fe76dbf01125e44917ea78fe56e3538b0bb48819f695",
+    "size_bytes": 3268
+  },
+  "metrics/comparacion_heavy_72h.png": {
+    "sha256": "87f463192b7046e1b65133b83a8162218469bdfd85903950af1a1fc923b566cc",
+    "size_bytes": 606022
+  },
+  "metrics/experimento_candidatos_limpios.json": {
+    "sha256": "6737a2c69c54292aa51ca4a75d907a31d8449cccfa16228d86f8201d062fdce1",
+    "size_bytes": 13940
+  },
+  "metrics/impacto_pv_100kwp_72h.png": {
+    "sha256": "50125cf84ce5b5d34e60c3a5d5ecfbe4aba596876398ba52378069f1211aa784",
+    "size_bytes": 213715
+  },
+  "metrics/INFORME_TECNICO_MOS_V3_TIMEXER_SOFTS.md": {
+    "sha256": "04be9a88634ce9df769082fee54ad76d113935bb66ac91f592b4c4f4ac304b69",
+    "size_bytes": 26190
+  },
+  "metrics/resultados_mos_v3_unificado.json": {
+    "sha256": "ff14e2a04033af46b592bae91541fdd3257bcc0c85c43b34eefa91d0d8da39e5",
+    "size_bytes": 13086
+  },
+  "metrics/resumen_6_modelos_graficados.json": {
+    "sha256": "167e8b48f255a25a74521768e61ff393e889a2cb40324e1b9e78e09082c1f6eb",
+    "size_bytes": 14477
+  },
+  "README.md": {
+    "sha256": "10134533e86ddb349a1bf1bd102fe36549453cfb18babd7d683c7c8553ff25e6",
+    "size_bytes": 7242
+  },
+  "reference/losses.py": {
+    "sha256": "c73c4e5f45039a5cec2abf084aff787d09dcb8e1c5506e3fe773466bb67c66e8",
+    "size_bytes": 7687
+  },
+  "reference/mos_v3_forecaster_offline_ref.py": {
+    "sha256": "0e94bfb3186ead57f1d71c825acb330ff125c4bae13220da0861757b04593212",
+    "size_bytes": 30070
+  },
+  "reference/softs.py": {
+    "sha256": "947c558e643972b569c1c0439d022b9c24be7a2ab9df438744451a5246fb1571",
+    "size_bytes": 8223
+  },
+  "reference/timexer.py": {
+    "sha256": "998017456f90ffbf6d51c7868d6add27e96b6ecd0cb52d785e8cca3d97d2145a",
+    "size_bytes": 12738
+  },
+  "SPEC_MOS_V3.md": {
+    "sha256": "8992def6ade61d2f8fb9375682d914d8a8554a9640ea91c5d2dad56cc18b4e6b",
+    "size_bytes": 10878
+  }
+}

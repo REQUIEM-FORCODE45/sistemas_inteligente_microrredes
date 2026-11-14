@@ -1,0 +1,86 @@
+{
+  "fast2_weights": {
+    "shortwave_radiation": {
+      "tx_heavy_256": 0.75,
+      "sf_local_128": 0.25
+    },
+    "direct_normal_irradiance": {
+      "tx_heavy_256": 0.6,
+      "sf_local_128": 0.4
+    },
+    "diffuse_radiation": {
+      "tx_heavy_256": 0.75,
+      "sf_local_128": 0.25
+    },
+    "temperature_2m": {
+      "tx_heavy_256": 0.9,
+      "sf_local_128": 0.1
+    },
+    "relative_humidity_2m": {
+      "tx_heavy_256": 0.7,
+      "sf_local_128": 0.3
+    },
+    "cloud_cover": {
+      "tx_heavy_256": 0.3,
+      "sf_local_128": 0.7
+    },
+    "wind_speed_100m": {
+      "tx_heavy_256": 0.6,
+      "sf_local_128": 0.4
+    },
+    "wind_speed_10m": {
+      "tx_heavy_256": 0.55,
+      "sf_local_128": 0.45
+    },
+    "surface_pressure": {
+      "tx_heavy_256": 0.6,
+      "sf_local_128": 0.4
+    },
+    "precipitation": {
+      "tx_heavy_256": 0.1,
+      "sf_local_128": 0.9
+    }
+  },
+  "optimal_weights": {
+    "shortwave_radiation": {
+      "fast2_neural": 0.35,
+      "lgbm_direct": 0.65
+    },
+    "direct_normal_irradiance": {
+      "fast2_neural": 0.75,
+      "lgbm_direct": 0.25
+    },
+    "diffuse_radiation": {
+      "fast2_neural": 0.75,
+      "lgbm_direct": 0.25
+    },
+    "temperature_2m": {
+      "fast2_neural": 0.55,
+      "lgbm_direct": 0.45
+    },
+    "relative_humidity_2m": {
+      "fast2_neural": 0.45,
+      "lgbm_direct": 0.55
+    },
+    "cloud_cover": {
+      "fast2_neural": 1.0,
+      "lgbm_direct": 0.0
+    },
+    "wind_speed_100m": {
+      "fast2_neural": 0.8,
+      "lgbm_direct": 0.2
+    },
+    "wind_speed_10m": {
+      "fast2_neural": 0.5,
+      "lgbm_direct": 0.5
+    },
+    "surface_pressure": {
+      "fast2_neural": 0.5,
+      "lgbm_direct": 0.5
+    },
+    "precipitation": {
+      "fast2_neural": 0.45,
+      "lgbm_direct": 0.55
+    }
+  }
+}

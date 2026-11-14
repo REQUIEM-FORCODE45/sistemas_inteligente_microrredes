@@ -1,0 +1,148 @@
+{
+  "neural_forward": {
+    "iTransformer_v1": {
+      "cuda": {
+        "device": "cuda",
+        "params": 495192,
+        "p50_ms": 12.5,
+        "p95_ms": 18.51,
+        "mean_ms": 11.83,
+        "thr_b32_per_s": 1611.2,
+        "vram_mb": 18.5
+      },
+      "cpu": {
+        "device": "cpu",
+        "params": 495192,
+        "p50_ms": 14.66,
+        "p95_ms": 24.69,
+        "mean_ms": 15.42,
+        "thr_b32_per_s": 623.8,
+        "vram_mb": 0.0
+      }
+    },
+    "TimeXer_MOS_128d": {
+      "cuda": {
+        "device": "cuda",
+        "params": 757996,
+        "p50_ms": 24.1,
+        "p95_ms": 50.03,
+        "mean_ms": 26.04,
+        "thr_b32_per_s": 1794.4,
+        "vram_mb": 38.8
+      },
+      "cpu": {
+        "device": "cpu",
+        "params": 757996,
+        "p50_ms": 38.38,
+        "p95_ms": 49.03,
+        "mean_ms": 36.43,
+        "thr_b32_per_s": 260.3,
+        "vram_mb": 0.0
+      }
+    },
+    "SOFTS_MOS_128d": {
+      "cuda": {
+        "device": "cuda",
+        "params": 1125740,
+        "p50_ms": 21.91,
+        "p95_ms": 59.56,
+        "mean_ms": 30.89,
+        "thr_b32_per_s": 629.9,
+        "vram_mb": 39.3
+      },
+      "cpu": {
+        "device": "cpu",
+        "params": 1125740,
+        "p50_ms": 39.07,
+        "p95_ms": 57.91,
+        "mean_ms": 41.18,
+        "thr_b32_per_s": 195.9,
+        "vram_mb": 0.0
+      }
+    },
+    "TimeXer_Heavy_256d": {
+      "cuda": {
+        "device": "cuda",
+        "params": 3415660,
+        "p50_ms": 37.56,
+        "p95_ms": 80.02,
+        "mean_ms": 43.43,
+        "thr_b32_per_s": 598.3,
+        "vram_mb": 104.6
+      },
+      "cpu": {
+        "device": "cpu",
+        "params": 3415660,
+        "p50_ms": 63.16,
+        "p95_ms": 80.21,
+        "mean_ms": 63.66,
+        "thr_b32_per_s": 39.9,
+        "vram_mb": 0.0
+      }
+    },
+    "SOFTS_Heavy_256d": {
+      "cuda": {
+        "device": "cuda",
+        "params": 5004140,
+        "p50_ms": 37.76,
+        "p95_ms": 75.97,
+        "mean_ms": 40.96,
+        "thr_b32_per_s": 1076.7,
+        "vram_mb": 64.7
+      },
+      "cpu": {
+        "device": "cpu",
+        "params": 5004140,
+        "p50_ms": 96.77,
+        "p95_ms": 115.59,
+        "mean_ms": 95.7,
+        "thr_b32_per_s": 98.7,
+        "vram_mb": 0.0
+      }
+    }
+  },
+  "end_to_end_predict_72h": {
+    "fast": {
+      "cuda": {
+        "device": "cuda",
+        "p50_ms": 32.02,
+        "p95_ms": 43.93,
+        "mean_ms": 31.63
+      },
+      "cpu": {
+        "device": "cpu",
+        "p50_ms": 74.33,
+        "p95_ms": 94.09,
+        "mean_ms": 76.1
+      }
+    },
+    "neural": {
+      "cuda": {
+        "device": "cuda",
+        "p50_ms": 78.51,
+        "p95_ms": 114.54,
+        "mean_ms": 83.48
+      },
+      "cpu": {
+        "device": "cpu",
+        "p50_ms": 220.8,
+        "p95_ms": 275.45,
+        "mean_ms": 217.93
+      }
+    },
+    "hybrid": {
+      "cuda": {
+        "device": "cuda",
+        "p50_ms": 84.9,
+        "p95_ms": 140.18,
+        "mean_ms": 90.44
+      },
+      "cpu": {
+        "device": "cpu",
+        "p50_ms": 177.69,
+        "p95_ms": 208.74,
+        "mean_ms": 182.93
+      }
+    }
+  }
+}
